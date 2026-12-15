@@ -17,6 +17,7 @@
   --tn-cyan: #0f4b6e;
   --tn-magenta: #5a3e8e;
   --tn-blue: #2e7de9;
+  --tn-red: #8c4351;
   --tn-muted: #8c8fa1;
 }
 
@@ -29,6 +30,7 @@
   --tn-cyan: #7dcfff;
   --tn-magenta: #bb9af7;
   --tn-blue: #7aa2f7;
+  --tn-red: #f7768e;
   --tn-muted: #565f89;
 }
 
@@ -128,6 +130,15 @@ body {
 .c-blue:hover {
   background-color: var(--tn-bg);
   border-color: var(--tn-blue);
+}
+
+.c-red {
+  color: var(--tn-red);
+}
+
+.c-red:hover {
+  background-color: var(--tn-bg);
+  border-color: var(--tn-red);
 }
 
 .footer {
